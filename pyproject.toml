@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conversor-pdf"
+version = "0.1.0"
+description = "CLI e funcoes para converter imagens em PDF."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python>=4.8",
+    "Pillow>=10.0",
+]
+
+[project.scripts]
+conversor_pdf = "conversor_pdf:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["conversor_pdf"]
